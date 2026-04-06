@@ -1,0 +1,17 @@
+
+fastapi==0.135.3
+uvicorn==0.42.0
+
+
+pandas==3.0.2
+
+
+requests==2.33.1
+beautifulsoup4==4.14.3
+
+
+playwright==1.58.0
+playwright-stealth==1.0.6
+
+
+setuptools<82
